@@ -1,6 +1,6 @@
 # Machines
 
-FluxForge includes 8 placeable machines plus the Flux Jetpack. All machines are crafted items that can be placed and broken without losing their type — the machine registry tracks them by location.
+FluxForge includes 8 placeable machines plus the Flux Jetpack. All machines are crafted items that can be placed and broken without losing their type - the machine registry tracks them by location.
 
 ---
 
